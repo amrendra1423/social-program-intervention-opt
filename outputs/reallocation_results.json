@@ -1,0 +1,147 @@
+{
+  "league_table": [
+    {
+      "key": "tt",
+      "lever": "Tetanus / ANC-immunization contact",
+      "program": "ANC-linked TT + VHND",
+      "cost": 120,
+      "mean": 89.67297297297299,
+      "p75": 94.85,
+      "headroom": 5.177027027027009,
+      "eff": 0.32274331103739884,
+      "effse": 0.09763118227273183,
+      "p": 0.0014551670235789234,
+      "inr_per_pp": 1200,
+      "roi": 0.00026895275919783235,
+      "roi_1e5": 26.895275919783234
+    },
+    {
+      "key": "vita",
+      "lever": "Vitamin A / VHND outreach",
+      "program": "VHND campaigns",
+      "cost": 90,
+      "mean": 70.4392523364486,
+      "p75": 82.4,
+      "headroom": 11.960747663551402,
+      "eff": 0.13186201912705564,
+      "effse": 0.12208423705901121,
+      "p": 0.28356300603392426,
+      "inr_per_pp": 900,
+      "roi": 0.00014651335458561738,
+      "roi_1e5": 14.651335458561737
+    },
+    {
+      "key": "pnc",
+      "lever": "Postnatal home visits (HBNC)",
+      "program": "ASHA home visits",
+      "cost": 250,
+      "mean": 73.58648648648649,
+      "p75": 87.69999999999999,
+      "headroom": 14.113513513513496,
+      "eff": 0.12952258639818182,
+      "effse": 0.1197421481499727,
+      "p": 0.2828608403355507,
+      "inr_per_pp": 2500,
+      "roi": 5.1809034559272725e-05,
+      "roi_1e5": 5.180903455927273
+    },
+    {
+      "key": "delivery",
+      "lever": "Public institutional delivery",
+      "program": "JSY incentive + facility",
+      "cost": 2000,
+      "mean": 62.849999999999994,
+      "p75": 76.0,
+      "headroom": 13.150000000000006,
+      "eff": 0.4579800695467571,
+      "effse": 0.1884406058389326,
+      "p": 0.01747437067568377,
+      "inr_per_pp": 20000,
+      "roi": 2.2899003477337852e-05,
+      "roi_1e5": 2.289900347733785
+    },
+    {
+      "key": "anc",
+      "lever": "ANC 4+ visits",
+      "program": "ANM camps / PMSMA",
+      "cost": 400,
+      "mean": 60.323423423423414,
+      "p75": 75.0,
+      "headroom": 14.676576576576586,
+      "eff": 0.029999917497148643,
+      "effse": 0.1127468708231269,
+      "p": 0.7909061440923039,
+      "inr_per_pp": 4000,
+      "roi": 7.49997937428716e-06,
+      "roi_1e5": 0.749997937428716
+    },
+    {
+      "key": "ifa",
+      "lever": "IFA supplementation",
+      "program": "Supplement supply chain",
+      "cost": 40,
+      "mean": 47.772972972972966,
+      "p75": 64.05000000000001,
+      "headroom": 16.277027027027046,
+      "eff": 0.0,
+      "effse": 0.11496148936946017,
+      "p": 0.904384218870283,
+      "inr_per_pp": 400,
+      "roi": 0.0,
+      "roi_1e5": 0.0
+    },
+    {
+      "key": "register",
+      "lever": "Registration / MCP card",
+      "program": "ASHA registration",
+      "cost": 60,
+      "mean": 94.12792792792791,
+      "p75": 98.55,
+      "headroom": 4.422072072072083,
+      "eff": 0.0,
+      "effse": 0.13365896061949434,
+      "p": 0.03891770117238729,
+      "inr_per_pp": 600,
+      "roi": 0.0,
+      "roi_1e5": 0.0
+    }
+  ],
+  "fund": [
+    "tt",
+    "vita",
+    "pnc"
+  ],
+  "cut": [
+    "ifa",
+    "register",
+    "anc"
+  ],
+  "detail": {
+    "tt": {
+      "dcov": 5.2,
+      "imm": 1.67,
+      "cost": 6212
+    },
+    "vita": {
+      "dcov": 12.0,
+      "imm": 1.58,
+      "cost": 10765
+    },
+    "pnc": {
+      "dcov": 14.1,
+      "imm": 1.83,
+      "cost": 35284
+    }
+  },
+  "base_imm": 75.47663551401868,
+  "unimm": 24.52336448598132,
+  "imm_gain": 5.076037954653858,
+  "se_gain": 2.2899232001098153,
+  "ci_lo": 0.5877884824386195,
+  "ci_hi": 9.564287426869097,
+  "newimm": 80.55267346867254,
+  "rel_unimm_red": 20.698782818138817,
+  "cost_needed": 52260.88911341241,
+  "envelope": 290338.2728522912,
+  "reall_pct": 0.18
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+venv/
+# stray in-session duplicate (cannot be removed in the authoring sandbox)
+analysis/
+# LibreOffice lock/temp files
+.~lock.*#
+*.tmp
